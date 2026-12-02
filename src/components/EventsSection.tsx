@@ -114,9 +114,17 @@ export const EventsSection: React.FC = () => {
               </p>
             </div>
 
-            <div className="flex items-center gap-gutter-sm text-body-sm text-on-surface-variant border-t border-outline pt-gutter-md">
-              <Calendar className="w-4 h-4 text-primary shrink-0" aria-hidden="true" />
-              <span>ABV-IIITM Gwalior campus · Dates announced on Meetup &amp; WhatsApp</span>
+            <div className="flex flex-wrap items-center justify-between gap-gutter-sm text-body-sm text-on-surface-variant border-t border-outline pt-gutter-md">
+              <div className="flex items-center gap-gutter-sm">
+                <Calendar className="w-4 h-4 text-primary shrink-0" aria-hidden="true" />
+                <span>ABV-IIITM Gwalior campus · Dates announced on Meetup &amp; WhatsApp</span>
+              </div>
+              <a
+                href={`mailto:${COMMUNITY_LINKS.email}`}
+                className="font-mono text-mono-sm text-on-surface hover:text-primary transition-colors"
+              >
+                {COMMUNITY_LINKS.email}
+              </a>
             </div>
           </div>
 

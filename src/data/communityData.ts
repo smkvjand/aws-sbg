@@ -23,9 +23,11 @@ export interface BuilderPillar {
 }
 
 export const COMMUNITY_LINKS = {
+  siteUrl: 'https://aws-sbg-iiitm.vercel.app',
   meetup:
     'https://www.meetup.com/aws-sbg-at-abv-indian-inst-of-information-tech-mgmt-gwalior/',
   whatsapp: 'https://chat.whatsapp.com/HsNBGkbJgXCJvLY9jpHi0I',
+  email: 'awssbg@iiitm.ac.in',
 } as const;
 
 export const BUILDER_PILLARS: BuilderPillar[] = [

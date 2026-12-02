@@ -109,6 +109,16 @@ export const CommunityModal: React.FC<CommunityModalProps> = ({ modal, onClose }
                   <MessageCircle className="w-4 h-4" aria-hidden="true" />
                 </span>
               </a>
+
+              <div className="flex items-center justify-between gap-gutter-sm pt-gutter-xs border-t border-outline text-body-sm text-on-surface-variant">
+                <span>Want to speak or collaborate?</span>
+                <a
+                  href={`mailto:${COMMUNITY_LINKS.email}`}
+                  className="font-mono text-mono-sm text-on-surface hover:text-primary transition-colors"
+                >
+                  {COMMUNITY_LINKS.email}
+                </a>
+              </div>
             </div>
           </div>
         )}

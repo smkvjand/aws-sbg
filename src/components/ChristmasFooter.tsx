@@ -139,7 +139,13 @@ export const ChristmasFooter: React.FC = () => {
         <div className="flex flex-col gap-gutter-sm">
           <BuilderGroupLogo compactOnMobile size="sm" />
           <p className="text-body-sm text-on-surface-variant">
-            Independent student-led developer community · ABV-IIITM Gwalior
+            Independent student-led developer community · ABV-IIITM Gwalior ·{' '}
+            <a
+              href={`mailto:${COMMUNITY_LINKS.email}`}
+              className="text-on-surface hover:text-primary transition-colors duration-state-change"
+            >
+              {COMMUNITY_LINKS.email}
+            </a>
           </p>
         </div>
 
@@ -167,6 +173,12 @@ export const ChristmasFooter: React.FC = () => {
             className="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors duration-state-change"
           >
             Sessions
+          </a>
+          <a
+            href={`mailto:${COMMUNITY_LINKS.email}`}
+            className="text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change"
+          >
+            Email
           </a>
           <a
             href={COMMUNITY_LINKS.meetup}
