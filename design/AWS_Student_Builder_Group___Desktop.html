@@ -1,0 +1,664 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AWS Student Builder Group — ABV-IIITM Gwalior</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="dcb5566d7034d199===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#0B0B0E',
+        'on-surface': '#F4F4F6',
+        'surface-container-low': '#121217',
+        'surface-container': '#1B1B20',
+        'surface-container-high': '#24242B',
+        'on-surface-variant': '#ADAAAE',
+        'outline': '#26262E',
+        'outline-strong': '#3E3E48',
+        'primary': '#F26C29',
+        'on-primary': '#0B0B0E',
+        'secondary': '#A864F2',
+        'on-secondary': '#0B0B0E',
+        'tertiary': '#4D8EFF',
+        'on-tertiary': '#0B0B0E',
+        'charm-orange': '#F26C29',
+        'on-charm-orange': '#0B0B0E',
+        'charm-purple': '#A864F2',
+        'on-charm-purple': '#0B0B0E',
+        'charm-blue': '#4D8EFF',
+        'on-charm-blue': '#0B0B0E',
+        'charm-green': '#8CE063',
+        'on-charm-green': '#0B0B0E',
+        'charm-pink': '#EC5B83',
+        'on-charm-pink': '#0B0B0E',
+        'success': '#8CE063',
+        'on-success': '#0B0B0E',
+        'error': '#FF5449',
+        'on-error': '#0B0B0E',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+        'label': ['"Spline Sans Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['72px', { lineHeight: '76px', letterSpacing: '-1.5px', fontWeight: '800' }],
+        'display-xl-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'mono-lg': ['20px', { lineHeight: '26px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.75px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '320ms',
+        'charm-drift': '16000ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'charm-drift': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'charm-drift': 'linear',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Mulish:wght@700;800&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+
+    /* Ultra-subtle dark atmospheric grid */
+    .builder-grid-bg {
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+      background-size: 80px 80px;
+    }
+
+    /* Falling Geometric Charms Animation */
+    @keyframes charmFall {
+      0% { transform: translate3d(0, -10vh, 0) rotate(0deg); opacity: 0; }
+      12% { opacity: 0.55; }
+      50% { transform: translate3d(var(--drift, 20px), 52vh, 0) rotate(180deg); }
+      88% { opacity: 0.55; }
+      100% { transform: translate3d(calc(var(--drift, 20px) * -0.5), 110vh, 0) rotate(360deg); opacity: 0; }
+    }
+    .falling-charm {
+      position: absolute; top: -60px; will-change: transform, opacity;
+      animation: charmFall var(--duration, 18s) linear var(--delay, 0s) infinite;
+    }
+
+    /* Christmas Footer: Santa Sleigh Left-to-Right along the snowy top border */
+    @keyframes santaGlide {
+      0% { transform: translate3d(-240px, 2px, 0); }
+      25% { transform: translate3d(25vw, -4px, 0); }
+      50% { transform: translate3d(55vw, 1px, 0); }
+      75% { transform: translate3d(82vw, -3px, 0); }
+      100% { transform: translate3d(calc(100vw + 240px), 2px, 0); }
+    }
+    .santa-sleigh-track {
+      will-change: transform;
+      animation: santaGlide 22s linear infinite;
+    }
+
+    /* Christmas Footer: Gently Falling Snowflakes */
+    @keyframes snowDrift {
+      0% { transform: translate3d(0, -10px, 0); opacity: 0; }
+      18% { opacity: 0.85; }
+      85% { opacity: 0.85; }
+      100% { transform: translate3d(var(--snow-x, 14px), 150px, 0); opacity: 0; }
+    }
+    .snowflake-particle {
+      will-change: transform, opacity;
+      animation: snowDrift var(--snow-dur, 7s) linear var(--snow-delay, 0s) infinite;
+    }
+
+    .launch-tile {
+      transition: transform 300ms cubic-bezier(0.22, 1, 0.36, 1), border-color 300ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .launch-tile:hover {
+      transform: translateY(-4px);
+      border-color: #3E3E48;
+    }
+
+    .charm-block {
+      transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .charm-block:hover {
+      transform: scale(1.08);
+    }
+
+    [hidden] { display: none !important; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .falling-charm, .santa-sleigh-track, .snowflake-particle {
+        animation: none !important;
+      }
+      .falling-charm { display: none; }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary overflow-x-hidden">
+
+  <!-- REUSABLE FALLING GEOMETRIC CHARMS BACKGROUND LAYER -->
+  <div id="falling-charms-layer" aria-hidden="true" class="fixed inset-0 pointer-events-none z-0 overflow-hidden builder-grid-bg"></div>
+
+  <!-- ROOT PAGE SHELL -->
+  <div class="relative z-10 min-h-screen flex flex-col">
+
+    <!-- 1. APPLE / GOOGLE LAUNCH NAVIGATION -->
+    <header class="sticky top-0 z-40 bg-surface border-b border-outline">
+      <div class="max-w-6xl mx-auto px-gutter-xl h-16 flex items-center justify-between gap-gutter-lg">
+        <a href="#home" class="flex items-center gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+          <div class="flex flex-col items-center justify-center">
+            <span class="font-mono text-mono-md text-on-surface font-semibold leading-none">aws</span>
+            <svg width="24" height="7" viewBox="0 0 26 8" fill="none" aria-hidden="true">
+              <path d="M2 2C7.5 6.5 16.5 6.5 22.5 2.5" stroke="#F26C29" stroke-width="2" stroke-linecap="round"></path>
+              <path d="M20.5 1.5L23.5 2.2L22.2 5" stroke="#F26C29" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </div>
+          <span class="font-title text-body-md text-on-surface font-semibold" data-design-text-token="body-md">Student Builder Group</span>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#home" class="text-body-sm text-on-surface hover:text-primary transition-colors duration-state-change" data-design-text-token="body-sm">Home</a>
+          <a href="#about" class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-design-text-token="body-sm">About</a>
+          <a href="#what-we-do" class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-design-text-token="body-sm">What We Do</a>
+          <a href="#events" class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-design-text-token="body-sm">Events</a>
+        </nav>
+
+        <div class="flex items-center shrink-0">
+          <!-- COMPONENT: button-primary -->
+          <a href="#events" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-xs bg-primary text-on-primary px-gutter-lg py-gutter-sm rounded-full font-body text-body-sm font-semibold whitespace-nowrap transition-transform duration-state-change ease-state-change hover:opacity-90 active:scale-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+            <span data-design-text-token="body-sm">Join Community</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- 2. HERO SECTION (Apple Keynote Centered Composition + Authentic AWS Builder Center Corner & Scattered Charms) -->
+      <section id="home" class="relative overflow-hidden border-b border-outline pt-28 pb-32 px-gutter-xl">
+
+        <!-- TOP-RIGHT CORNER CLUSTER (Exact AWS Builder Center square charm cluster) -->
+        <div aria-hidden="true" class="hidden lg:grid grid-cols-3 gap-0 absolute top-0 right-0 pointer-events-none">
+          <div></div>
+          <div class="w-16 h-16 bg-charm-orange flex items-center justify-center">
+            <svg class="w-10 h-10" viewBox="0 0 64 64" fill="none"><path d="M16 14H48C48 23.9411 40.8366 30 32 30C23.1634 30 16 23.9411 16 14Z" fill="#0B0B0E"></path><path d="M16 50H48C48 40.0589 40.8366 34 32 34C23.1634 34 16 40.0589 16 50Z" fill="#0B0B0E"></path></svg>
+          </div>
+          <div class="w-16 h-16 bg-charm-purple flex items-center justify-center">
+            <svg class="w-10 h-10" viewBox="0 0 64 64" fill="none"><path d="M16 14C16 33.8823 32.1177 50 52 50V36C39.8497 36 30 26.1503 30 14H16Z" fill="#0B0B0E"></path></svg>
+          </div>
+          <div class="w-16 h-16 bg-charm-green flex items-center justify-center">
+            <svg class="w-10 h-10" viewBox="0 0 64 64" fill="none"><rect x="16" y="14" width="12" height="36" rx="6" fill="#0B0B0E"></rect><rect x="36" y="14" width="12" height="36" rx="6" fill="#0B0B0E"></rect></svg>
+          </div>
+          <div class="w-16 h-16 bg-charm-blue flex items-center justify-center">
+            <svg class="w-10 h-10" viewBox="0 0 64 64" fill="none"><circle cx="20" cy="44" r="9" fill="#0B0B0E"></circle><circle cx="44" cy="20" r="9" fill="#0B0B0E"></circle><rect x="17" y="29" width="30" height="8" rx="4" transform="rotate(-45 32 32)" fill="#0B0B0E"></rect></svg>
+          </div>
+          <div></div>
+          <div></div>
+          <div></div>
+          <div class="w-16 h-16 bg-charm-pink flex items-center justify-center">
+            <svg class="w-10 h-10" viewBox="0 0 64 64" fill="none"><circle cx="32" cy="32" r="18" fill="#0B0B0E"></circle></svg>
+          </div>
+        </div>
+
+        <!-- TOP-LEFT SCATTERED CHARM PAIR -->
+        <div aria-hidden="true" class="hidden lg:grid grid-cols-2 gap-0 absolute top-16 left-12 pointer-events-none">
+          <div class="w-12 h-12 bg-charm-pink flex items-center justify-center">
+            <svg class="w-7 h-7" viewBox="0 0 64 64" fill="none"><path d="M12 14C24 14 28 22 28 32C28 42 24 50 12 50V14Z" fill="#0B0B0E"></path><path d="M52 14C40 14 36 22 36 32C36 42 40 50 52 50V14Z" fill="#0B0B0E"></path></svg>
+          </div>
+          <div></div>
+          <div></div>
+          <div class="w-12 h-12 bg-charm-blue flex items-center justify-center">
+            <svg class="w-7 h-7" viewBox="0 0 64 64" fill="none"><circle cx="18" cy="18" r="6" fill="#0B0B0E"></circle><circle cx="46" cy="18" r="6" fill="#0B0B0E"></circle><circle cx="32" cy="32" r="7" fill="#0B0B0E"></circle><circle cx="18" cy="46" r="6" fill="#0B0B0E"></circle><circle cx="46" cy="46" r="6" fill="#0B0B0E"></circle></svg>
+          </div>
+        </div>
+
+        <!-- BOTTOM-LEFT CORNER: 5x5 Pixel Grid Block + Purple Clover (directly from reference) -->
+        <div aria-hidden="true" class="hidden lg:flex items-end gap-0 absolute bottom-0 left-0 pointer-events-none">
+          <svg width="70" height="70" viewBox="0 0 25 25" fill="none">
+            <rect x="0" y="0" width="5" height="5" fill="#7D2D00"></rect><rect x="5" y="0" width="5" height="5" fill="#8CE063"></rect><rect x="10" y="0" width="5" height="5" fill="#002E6A"></rect><rect x="15" y="0" width="5" height="5" fill="#A864F2"></rect><rect x="20" y="0" width="5" height="5" fill="#7A1C3E"></rect>
+            <rect x="0" y="5" width="5" height="5" fill="#F26C29"></rect><rect x="5" y="5" width="5" height="5" fill="#2A4018"></rect><rect x="10" y="5" width="5" height="5" fill="#4D8EFF"></rect><rect x="15" y="5" width="5" height="5" fill="#4A007F"></rect><rect x="20" y="5" width="5" height="5" fill="#EC5B83"></rect>
+            <rect x="0" y="10" width="5" height="5" fill="#7D2D00"></rect><rect x="5" y="10" width="5" height="5" fill="#8CE063"></rect><rect x="10" y="10" width="5" height="5" fill="#002E6A"></rect><rect x="15" y="10" width="5" height="5" fill="#A864F2"></rect><rect x="20" y="10" width="5" height="5" fill="#7A1C3E"></rect>
+            <rect x="0" y="15" width="5" height="5" fill="#F26C29"></rect><rect x="5" y="15" width="5" height="5" fill="#2A4018"></rect><rect x="10" y="15" width="5" height="5" fill="#4D8EFF"></rect><rect x="15" y="15" width="5" height="5" fill="#4A007F"></rect><rect x="20" y="15" width="5" height="5" fill="#EC5B83"></rect>
+            <rect x="0" y="20" width="5" height="5" fill="#7D2D00"></rect><rect x="5" y="20" width="5" height="5" fill="#8CE063"></rect><rect x="10" y="20" width="5" height="5" fill="#002E6A"></rect><rect x="15" y="20" width="5" height="5" fill="#A864F2"></rect><rect x="20" y="20" width="5" height="5" fill="#7A1C3E"></rect>
+          </svg>
+          <div class="w-14 h-14 bg-charm-purple flex items-center justify-center mb-14">
+            <svg class="w-9 h-9" viewBox="0 0 64 64" fill="none"><circle cx="22" cy="22" r="10" fill="#0B0B0E"></circle><circle cx="42" cy="22" r="10" fill="#0B0B0E"></circle><circle cx="22" cy="42" r="10" fill="#0B0B0E"></circle><circle cx="42" cy="42" r="10" fill="#0B0B0E"></circle><circle cx="32" cy="32" r="7" fill="#A864F2"></circle></svg>
+          </div>
+        </div>
+
+        <!-- BOTTOM-RIGHT SCATTERED CHARM -->
+        <div aria-hidden="true" class="hidden lg:flex items-center gap-0 absolute bottom-8 right-24 pointer-events-none">
+          <div class="w-12 h-12 bg-charm-orange flex items-center justify-center">
+            <svg class="w-7 h-7" viewBox="0 0 64 64" fill="none"><path d="M12 30C22 30 30 22 30 12H18C18 17.5 15.5 20 12 20V30Z" fill="#0B0B0E"></path><path d="M52 34C42 34 34 42 34 52H46C46 46.5 48.5 44 52 44V34Z" fill="#0B0B0E"></path></svg>
+          </div>
+          <div class="w-12 h-12 bg-charm-green flex items-center justify-center mt-12">
+            <svg class="w-7 h-7" viewBox="0 0 64 64" fill="none"><path d="M16 14C16 33.8823 32.1177 50 52 50V36C39.8497 36 30 26.1503 30 14H16Z" fill="#0B0B0E"></path></svg>
+          </div>
+        </div>
+
+        <!-- Centered Apple-style Launch Copy -->
+        <div class="relative z-10 max-w-3xl mx-auto flex flex-col items-center text-center gap-gutter-lg">
+          <div class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full bg-surface-container-low border border-outline">
+            <span class="w-2 h-2 rounded-full bg-charm-orange inline-block"></span>
+            <span class="font-mono text-mono-sm text-on-surface-variant" data-design-text-token="mono-sm">ABV-IIITM GWALIOR</span>
+          </div>
+
+          <h1 class="font-display text-display-xl text-on-surface text-balance" data-design-text-token="display-xl">
+            Build what&#39;s next.
+          </h1>
+
+          <p class="text-body-lg text-on-surface-variant max-w-2xl text-pretty" data-design-text-token="body-lg">
+            A community of student builders exploring cloud computing, artificial intelligence, and emerging technologies through hands-on creation.
+          </p>
+
+          <div class="flex flex-wrap items-center justify-center gap-gutter-md pt-gutter-sm">
+            <!-- COMPONENT: button-primary -->
+            <a href="#about" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary px-gutter-lg py-gutter-sm rounded-full font-body text-body-sm font-semibold transition-transform duration-state-change ease-state-change hover:opacity-90 active:scale-95">
+              <span data-design-text-token="body-sm">Explore the Community</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+            </a>
+
+            <!-- COMPONENT: button-secondary -->
+            <a href="#events" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm bg-surface-container-low text-on-surface border border-outline-strong px-gutter-lg py-gutter-sm rounded-full font-body text-body-sm font-semibold transition-colors duration-state-change ease-state-change hover:bg-surface-container hover:border-on-surface-variant">
+              <span data-design-text-token="body-sm">Upcoming Sessions</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. ABOUT (Apple Keynote Manifesto + Corner Scattered Charms) -->
+      <section id="about" class="relative overflow-hidden py-28 px-gutter-xl border-b border-outline">
+        <!-- Corner Charm Accent (Top-Left) -->
+        <div aria-hidden="true" class="hidden lg:flex absolute top-0 left-16 pointer-events-none">
+          <div class="w-11 h-11 bg-charm-blue flex items-center justify-center">
+            <svg class="w-6 h-6" viewBox="0 0 64 64" fill="none"><circle cx="32" cy="32" r="18" fill="#0B0B0E"></circle></svg>
+          </div>
+          <div class="w-11 h-11 bg-charm-pink flex items-center justify-center mt-11">
+            <svg class="w-6 h-6" viewBox="0 0 64 64" fill="none"><circle cx="20" cy="44" r="9" fill="#0B0B0E"></circle><circle cx="44" cy="20" r="9" fill="#0B0B0E"></circle><rect x="17" y="29" width="30" height="8" rx="4" transform="rotate(-45 32 32)" fill="#0B0B0E"></rect></svg>
+          </div>
+        </div>
+
+        <!-- Corner Charm Accent (Bottom-Right) -->
+        <div aria-hidden="true" class="hidden lg:block absolute bottom-0 right-12 w-12 h-12 bg-charm-purple flex items-center justify-center pointer-events-none">
+          <svg class="w-7 h-7" viewBox="0 0 64 64" fill="none"><path d="M22 14C34 14 42 22 42 32C42 42 34 50 22 50V14Z" fill="#0B0B0E"></path></svg>
+        </div>
+
+        <div class="relative z-10 max-w-4xl mx-auto flex flex-col items-center text-center gap-gutter-lg">
+          <span class="font-mono text-mono-sm text-charm-orange" data-design-text-token="mono-sm">ABOUT THE COMMUNITY</span>
+          <h2 class="font-display text-display-lg text-on-surface text-balance" data-design-text-token="display-lg">
+            We don&#39;t just learn technology. <span class="text-on-surface-variant">We build with it.</span>
+          </h2>
+          <p class="text-body-lg text-on-surface-variant max-w-2xl text-pretty" data-design-text-token="body-lg">
+            At ABV-IIITM Gwalior, student builders come together to explore AWS cloud architecture, artificial intelligence, and real-world software engineering through peer-led experimentation.
+          </p>
+        </div>
+      </section>
+
+      <!-- 4. WHAT WE DO (Google / Apple Bento Grid with Exact Sharp-Square Charms) -->
+      <section id="what-we-do" class="relative overflow-hidden py-24 px-gutter-xl border-b border-outline">
+        <!-- Random Corner Charm Cluster (Top-Right) -->
+        <div aria-hidden="true" class="hidden lg:grid grid-cols-2 gap-0 absolute top-0 right-0 pointer-events-none">
+          <div class="w-12 h-12 bg-charm-green flex items-center justify-center">
+            <svg class="w-7 h-7" viewBox="0 0 64 64" fill="none"><path d="M16 14C16 33.8823 32.1177 50 52 50V36C39.8497 36 30 26.1503 30 14H16Z" fill="#0B0B0E"></path></svg>
+          </div>
+          <div class="w-12 h-12 bg-charm-orange flex items-center justify-center">
+            <svg class="w-7 h-7" viewBox="0 0 64 64" fill="none"><path d="M16 14H48C48 23.9 40.8 30 32 30C23.2 30 16 23.9 16 14Z" fill="#0B0B0E"></path><path d="M16 50H48C48 40.1 40.8 34 32 34C23.2 34 16 40.1 16 50Z" fill="#0B0B0E"></path></svg>
+          </div>
+        </div>
+
+        <div class="relative z-10 max-w-6xl mx-auto flex flex-col gap-gutter-xl">
+          <div class="flex flex-col items-center text-center gap-gutter-sm">
+            <span class="font-mono text-mono-sm text-charm-purple" data-design-text-token="mono-sm">WHAT WE DO</span>
+            <h2 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+              Designed for hands-on builders.
+            </h2>
+          </div>
+
+          <!-- 2x2 Bento Panels with Sharp Square AWS Builder Center Charms -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+            <article class="launch-tile bg-surface-container-low border border-outline rounded-md p-gutter-xl flex flex-col justify-between gap-gutter-xl">
+              <div class="w-12 h-12 bg-charm-orange flex items-center justify-center charm-block">
+                <svg class="w-7 h-7" viewBox="0 0 64 64" fill="none"><path d="M16 14H48C48 23.9 40.8 30 32 30C23.2 30 16 23.9 16 14Z" fill="#0B0B0E"></path><path d="M16 50H48C48 40.1 40.8 34 32 34C23.2 34 16 40.1 16 50Z" fill="#0B0B0E"></path></svg>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Technical Workshops</h3>
+                <p class="text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Terminal-first sessions on serverless APIs, cloud architecture, and container workflows—built live on stage.
+                </p>
+              </div>
+            </article>
+
+            <article class="launch-tile bg-surface-container-low border border-outline rounded-md p-gutter-xl flex flex-col justify-between gap-gutter-xl">
+              <div class="w-12 h-12 bg-charm-blue flex items-center justify-center charm-block">
+                <svg class="w-7 h-7" viewBox="0 0 64 64" fill="none"><circle cx="18" cy="18" r="6" fill="#0B0B0E"></circle><circle cx="46" cy="18" r="6" fill="#0B0B0E"></circle><circle cx="32" cy="32" r="7" fill="#0B0B0E"></circle><circle cx="18" cy="46" r="6" fill="#0B0B0E"></circle><circle cx="46" cy="46" r="6" fill="#0B0B0E"></circle></svg>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">AI &amp; GenAI Exploration</h3>
+                <p class="text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Deep exploration of foundation models, RAG pipelines, and applied machine learning systems.
+                </p>
+              </div>
+            </article>
+
+            <article class="launch-tile bg-surface-container-low border border-outline rounded-md p-gutter-xl flex flex-col justify-between gap-gutter-xl">
+              <div class="w-12 h-12 bg-charm-pink flex items-center justify-center charm-block">
+                <svg class="w-7 h-7" viewBox="0 0 64 64" fill="none"><path d="M12 14C24 14 28 22 28 32C28 42 24 50 12 50V14Z" fill="#0B0B0E"></path><path d="M52 14C40 14 36 22 36 32C36 42 40 50 52 50V14Z" fill="#0B0B0E"></path></svg>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Hackathons &amp; Build Jams</h3>
+                <p class="text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Focused weekend build sprints turning campus ideas into working cloud deployments.
+                </p>
+              </div>
+            </article>
+
+            <article class="launch-tile bg-surface-container-low border border-outline rounded-md p-gutter-xl flex flex-col justify-between gap-gutter-xl">
+              <div class="w-12 h-12 bg-charm-green flex items-center justify-center charm-block">
+                <svg class="w-7 h-7" viewBox="0 0 64 64" fill="none"><circle cx="32" cy="32" r="16" fill="#0B0B0E"></circle></svg>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Community Collaboration</h3>
+                <p class="text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Peer study circles and architecture clinics connecting student developers across batches.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. EVENTS (Apple-style Feature Showcase + Corner Charm Cluster) -->
+      <section id="events" class="relative overflow-hidden py-24 px-gutter-xl">
+        <!-- Corner Charm Cluster (Bottom-Left sitting right above snow border) -->
+        <div aria-hidden="true" class="hidden lg:flex items-end gap-0 absolute bottom-0 left-0 pointer-events-none">
+          <div class="w-12 h-12 bg-charm-pink flex items-center justify-center">
+            <svg class="w-7 h-7" viewBox="0 0 64 64" fill="none"><circle cx="20" cy="44" r="9" fill="#0B0B0E"></circle><circle cx="44" cy="20" r="9" fill="#0B0B0E"></circle><rect x="17" y="29" width="30" height="8" rx="4" transform="rotate(-45 32 32)" fill="#0B0B0E"></rect></svg>
+          </div>
+          <div class="w-12 h-12 bg-charm-blue flex items-center justify-center">
+            <svg class="w-7 h-7" viewBox="0 0 64 64" fill="none"><circle cx="18" cy="18" r="6" fill="#0B0B0E"></circle><circle cx="46" cy="18" r="6" fill="#0B0B0E"></circle><circle cx="32" cy="32" r="7" fill="#0B0B0E"></circle><circle cx="18" cy="46" r="6" fill="#0B0B0E"></circle><circle cx="46" cy="46" r="6" fill="#0B0B0E"></circle></svg>
+          </div>
+        </div>
+
+        <div class="relative z-10 max-w-6xl mx-auto flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div>
+              <span class="font-mono text-mono-sm text-charm-blue" data-design-text-token="mono-sm">EVENTS</span>
+              <h2 class="font-headline text-headline-lg text-on-surface mt-gutter-xs" data-design-text-token="headline-lg">
+                Sessions &amp; Build Jams
+              </h2>
+            </div>
+
+            <!-- Pill Tabs -->
+            <div role="tablist" aria-label="Event categories" class="inline-flex p-gutter-xs rounded-full border border-outline bg-surface-container-low self-start">
+              <button role="tab" id="tab-upcoming" aria-selected="true" aria-controls="panel-upcoming" tabindex="0" class="event-tab-btn px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-body text-body-sm font-semibold transition-colors duration-state-change">
+                <span data-design-text-token="body-sm">Upcoming</span>
+              </button>
+              <button role="tab" id="tab-previous" aria-selected="false" aria-controls="panel-previous" tabindex="-1" class="event-tab-btn px-gutter-md py-gutter-xs rounded-full text-on-surface-variant hover:text-on-surface font-body text-body-sm font-semibold transition-colors duration-state-change">
+                <span data-design-text-token="body-sm">Previous</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Upcoming Panel -->
+          <div role="tabpanel" id="panel-upcoming" aria-labelledby="tab-upcoming" tabindex="0" class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-xl">
+            <article class="launch-tile flex flex-col gap-gutter-md group">
+              <div class="overflow-hidden rounded-md border border-outline">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBN-SF53DEbOxEI_xH21XbD__GoD6FOFL0WWFLf66dodvXZpqkIWNKYUAV5eaWIuFwBBgBz8nNdBAuN6YWpmXuJcqdwvxMDRDoL5wY-u7E2UqdOZ88LBWpApSbKA9XA9JpMPE1IgLDlAENO1nWu1OvI0ft9PUU6oW2PdXdo8CD9BzdF2Sa6_E5lXoCSFZBxrSjq3KoUUO0koEaEt46PgHorT3phIrTzcewQ5eBkDv9WR6ox-LvuOlDmchaWxAhcYw" alt="Students collaborating at a cloud architecture workshop" class="w-full h-72 object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="ebff9e0c297dca7c===../../images/event_cloud_workshop.jpg">
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between">
+                  <span class="font-mono text-mono-sm text-charm-orange" data-design-text-token="mono-sm">WORKSHOP · SAMPLE</span>
+                  <span class="font-mono text-mono-sm text-on-surface-variant" data-design-text-token="mono-sm">LHC-102 · ABV-IIITM</span>
+                </div>
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Serverless APIs with AWS Lambda</h3>
+                <p class="text-body-md text-on-surface-variant max-w-prose" data-design-text-token="body-md">
+                  Build and deploy a production REST API using API Gateway, Lambda, and DynamoDB in a 2-hour hands-on lab.
+                </p>
+              </div>
+            </article>
+
+            <article class="launch-tile flex flex-col gap-gutter-md group">
+              <div class="overflow-hidden rounded-md border border-outline">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrD_0zGRu6baCz0dz6fW27_C2CdVZdUa8IYhWboDiI8Q5VEc8aw7gPWf0TNZZpqnxLYH6kmT1CwD3DRt7WgTiYYkVJJ-ucR41A3_n2YeDJXTyjR1QEWHooyuk130Ic0r9L9D9ybVhBYCTwxgamP8DUylh_8bikBupuoJth2_Oh7G-oQBr-g11ACIOXzqypR-JAoBSGoCMdBoyzH6qaLUR6mV4DRxasTUjl428HkzxODchrq6PZT4pD-NqXvXN_8gaV0" alt="Student developer hackathon team working on AI architecture" class="w-full h-72 object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="02bdec130f8a59a1===../../images/event_genai_hackathon.jpg">
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between">
+                  <span class="font-mono text-mono-sm text-charm-purple" data-design-text-token="mono-sm">BUILD JAM · SAMPLE</span>
+                  <span class="font-mono text-mono-sm text-on-surface-variant" data-design-text-token="mono-sm">Innovation Lab · ABV-IIITM</span>
+                </div>
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">GenAI Campus Build Challenge</h3>
+                <p class="text-body-md text-on-surface-variant max-w-prose" data-design-text-token="body-md">
+                  Weekend sprint exploring RAG pipelines, embeddings, and practical AI assistants for student workflows.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <!-- Previous Panel -->
+          <div role="tabpanel" id="panel-previous" aria-labelledby="tab-previous" tabindex="0" hidden class="grid grid-cols-1 md:grid-cols-2 gap-gutter-xl">
+            <article class="bg-surface-container-low border border-outline rounded-md p-gutter-xl flex flex-col gap-gutter-xs">
+              <span class="font-mono text-mono-sm text-charm-green" data-design-text-token="mono-sm">ARCHIVE · SAMPLE</span>
+              <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Cloud Foundations Kickoff</h3>
+              <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                Introductory walkthrough of IAM, EC2, S3, and setting up clean AWS Free Tier sandboxes.
+              </p>
+            </article>
+            <article class="bg-surface-container-low border border-outline rounded-md p-gutter-xl flex flex-col gap-gutter-xs">
+              <span class="font-mono text-mono-sm text-charm-blue" data-design-text-token="mono-sm">ARCHIVE · SAMPLE</span>
+              <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Containerizing Student Apps</h3>
+              <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                Peer-led session on Dockerfiles, multi-stage builds, and deploying container workloads cleanly.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 6. CHRISTMAS FOOTER: Snow accumulating directly on the bottom horizontal border of main content, Santa gliding left-to-right -->
+    <footer class="relative bg-surface-container-low text-on-surface overflow-hidden">
+
+      <!-- MODULAR SEASONAL COMPONENT -->
+      <div id="seasonal-christmas-top" data-seasonal-theme="christmas" aria-hidden="true" class="relative w-full h-32 pointer-events-none overflow-hidden">
+        <div id="christmas-snow-layer" class="absolute inset-0 pointer-events-none"></div>
+
+        <!-- Snow Drift Accumulating Directly Along the Top Seam -->
+        <svg class="w-full h-14 absolute top-0 left-0" preserveAspectRatio="none" viewBox="0 0 1280 56" fill="none">
+          <line x1="0" y1="0.5" x2="1280" y2="0.5" stroke="#26262E" stroke-width="1"></line>
+          <path d="M0 0 L1280 0 L1280 18 Q 1120 34, 960 16 T 640 24 T 320 14 T 0 22 Z" fill="#E5E1E6"></path>
+          <path d="M0 0 L1280 0 L1280 10 Q 1080 22, 880 10 T 460 16 T 0 12 Z" fill="#F4F4F6"></path>
+        </svg>
+
+        <!-- Subtle Seasonal Lights -->
+        <svg class="w-full h-8 absolute top-2 left-0" preserveAspectRatio="none" viewBox="0 0 1280 32" fill="none">
+          <circle cx="90" cy="14" r="3" fill="#F26C29"></circle>
+          <circle cx="260" cy="16" r="3" fill="#8CE063"></circle>
+          <circle cx="440" cy="12" r="3" fill="#4D8EFF"></circle>
+          <circle cx="640" cy="18" r="3" fill="#EC5B83"></circle>
+          <circle cx="840" cy="13" r="3" fill="#A864F2"></circle>
+          <circle cx="1020" cy="16" r="3" fill="#F26C29"></circle>
+          <circle cx="1190" cy="12" r="3" fill="#8CE063"></circle>
+        </svg>
+
+        <!-- Animated Santa Sleigh + Reindeer Travelling Left to Right -->
+        <div class="santa-sleigh-track absolute top-1 left-0">
+          <svg width="210" height="64" viewBox="0 0 210 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M74 34 L126 30" stroke="#ADAAAE" stroke-width="1.2" stroke-dasharray="3 2"></path>
+            <g transform="translate(125, 16)">
+              <ellipse cx="26" cy="22" rx="13" ry="7" fill="#8C7167"></ellipse>
+              <rect x="34" y="10" width="6" height="14" rx="3" fill="#8C7167"></rect>
+              <ellipse cx="42" cy="11" rx="6" ry="4.5" fill="#8C7167"></ellipse>
+              <circle cx="48" cy="11" r="2.6" fill="#FF5449"></circle>
+              <path d="M38 7 L34 1 M38 7 L41 2 M36 4 L32 4" stroke="#E0C0B3" stroke-width="1.5" stroke-linecap="round"></path>
+              <path d="M17 27 L14 38 M23 27 L25 38 M32 27 L35 38 M36 27 L41 37" stroke="#8C7167" stroke-width="2.2" stroke-linecap="round"></path>
+              <circle cx="13" cy="20" r="2.2" fill="#F4F4F6"></circle>
+            </g>
+            <g transform="translate(8, 12)">
+              <path d="M4 46 H58 C64 46 67 41 64 37" stroke="#F26C29" stroke-width="2.5" stroke-linecap="round"></path>
+              <path d="M16 46 V39 M44 46 V39" stroke="#F26C29" stroke-width="2"></path>
+              <path d="M8 24 C8 36 16 40 32 40 H54 C58 40 60 32 54 28 H36 C28 28 24 22 16 22 H8 Z" fill="#EC5B83"></path>
+              <circle cx="30" cy="20" r="7" fill="#FF5449"></circle>
+              <circle cx="30" cy="11" r="5" fill="#FDDBCE"></circle>
+              <path d="M25 12 C25 17 35 17 35 12 Z" fill="#F4F4F6"></path>
+              <path d="M24 9 L30 2 L36 9 Z" fill="#FF5449"></path>
+              <circle cx="30" cy="2" r="2" fill="#F4F4F6"></circle>
+              <circle cx="17" cy="22" r="6" fill="#8CE063"></circle>
+            </g>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Clean Apple-style Footer Bar -->
+      <div class="relative z-10 max-w-6xl mx-auto px-gutter-xl pb-gutter-xl pt-gutter-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="text-body-sm text-on-surface font-semibold" data-design-text-token="body-sm">AWS Student Builder Group — ABV-IIITM Gwalior</span>
+          <p class="text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+            Independent student-led developer community.
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-gutter-xl">
+          <a href="#home" class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-design-text-token="body-sm">Home</a>
+          <a href="#about" class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-design-text-token="body-sm">About</a>
+          <a href="#what-we-do" class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-design-text-token="body-sm">What We Do</a>
+          <a href="#events" class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-design-text-token="body-sm">Events</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- INTERACTIVE SCRIPTS -->
+  <script>
+    (function () {
+      // 1. Falling Geometric Charms System
+      var charmsLayer = document.getElementById('falling-charms-layer');
+      var charmColors = ['#F26C29', '#A864F2', '#4D8EFF', '#8CE063', '#EC5B83'];
+      var charmPaths = [
+        '<path d="M16 14H48C48 23.9 40.8 30 32 30C23.2 30 16 23.9 16 14Z" fill="currentColor"/><path d="M16 50H48C48 40.1 40.8 34 32 34C23.2 34 16 40.1 16 50Z" fill="currentColor"/>',
+        '<circle cx="32" cy="32" r="18" fill="currentColor"/>',
+        '<path d="M16 14C16 33.9 32.1 50 52 50V36C39.8 36 30 26.2 30 14H16Z" fill="currentColor"/>',
+        '<circle cx="22" cy="22" r="9" fill="currentColor"/><circle cx="42" cy="22" r="9" fill="currentColor"/><circle cx="22" cy="42" r="9" fill="currentColor"/><circle cx="42" cy="42" r="9" fill="currentColor"/>',
+        '<circle cx="18" cy="18" r="5" fill="currentColor"/><circle cx="46" cy="18" r="5" fill="currentColor"/><circle cx="32" cy="32" r="6" fill="currentColor"/><circle cx="18" cy="46" r="5" fill="currentColor"/><circle cx="46" cy="46" r="5" fill="currentColor"/>'
+      ];
+
+      if (charmsLayer) {
+        var isMobile = window.innerWidth < 768;
+        var count = isMobile ? 6 : 12;
+        for (var i = 0; i < count; i++) {
+          var el = document.createElement('div');
+          el.className = 'falling-charm';
+          var size = 16 + (i % 4) * 7;
+          var leftPct = ((i * 19) + 7) % 94;
+          var duration = 17 + (i % 5) * 3;
+          var delay = -(i * 2.2);
+          var drift = ((i % 2 === 0 ? 1 : -1) * (14 + (i % 4) * 6)) + 'px';
+          el.style.left = leftPct + '%';
+          el.style.width = size + 'px';
+          el.style.height = size + 'px';
+          el.style.color = charmColors[i % charmColors.length];
+          el.style.setProperty('--duration', duration + 's');
+          el.style.setProperty('--delay', delay + 's');
+          el.style.setProperty('--drift', drift);
+          el.innerHTML = '<svg viewBox="0 0 64 64" width="' + size + '" height="' + size + '" fill="none">' + charmPaths[i % charmPaths.length] + '</svg>';
+          charmsLayer.appendChild(el);
+        }
+      }
+
+      // 2. Christmas Snowflakes Generator
+      var snowLayer = document.getElementById('christmas-snow-layer');
+      if (snowLayer) {
+        var snowCount = window.innerWidth < 768 ? 12 : 24;
+        for (var s = 0; s < snowCount; s++) {
+          var flake = document.createElement('div');
+          flake.className = 'snowflake-particle absolute top-0 rounded-full bg-on-surface';
+          var fSize = 2 + (s % 3) * 1.5;
+          flake.style.width = fSize + 'px';
+          flake.style.height = fSize + 'px';
+          flake.style.left = ((s * 13 + 3) % 98) + '%';
+          flake.style.setProperty('--snow-dur', (5 + (s % 4) * 1.6) + 's');
+          flake.style.setProperty('--snow-delay', -(s * 0.7) + 's');
+          flake.style.setProperty('--snow-x', ((s % 2 === 0 ? 1 : -1) * 14) + 'px');
+          snowLayer.appendChild(flake);
+        }
+      }
+
+      // 3. Accessible Events Tab Switcher
+      var tabBtns = document.querySelectorAll('.event-tab-btn');
+      tabBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var targetId = btn.getAttribute('aria-controls');
+          tabBtns.forEach(function (other) {
+            var isSelected = other === btn;
+            other.setAttribute('aria-selected', isSelected ? 'true' : 'false');
+            other.setAttribute('tabindex', isSelected ? '0' : '-1');
+            if (isSelected) {
+              other.classList.add('bg-primary', 'text-on-primary');
+              other.classList.remove('text-on-surface-variant');
+            } else {
+              other.classList.remove('bg-primary', 'text-on-primary');
+              other.classList.add('text-on-surface-variant');
+            }
+            var panel = document.getElementById(other.getAttribute('aria-controls'));
+            if (panel) {
+              if (other.getAttribute('aria-controls') === targetId) {
+                panel.removeAttribute('hidden');
+              } else {
+                panel.setAttribute('hidden', '');
+              }
+            }
+          });
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
