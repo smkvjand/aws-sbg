@@ -44,11 +44,11 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenJoinModal }) => {
         </nav>
 
         {/* Zone 3: Primary Action */}
-        <div className="flex items-center gap-gutter-xs md:gap-gutter-sm shrink-0">
+        <div className="flex items-center gap-1.5 sm:gap-gutter-sm shrink-0">
           <button
             type="button"
             onClick={onOpenJoinModal}
-            className="inline-flex items-center justify-center bg-primary text-on-primary px-gutter-md md:px-gutter-lg py-gutter-xs md:py-gutter-sm rounded-full font-body text-label-sm md:text-body-sm font-semibold whitespace-nowrap shrink-0 transition-transform duration-state-change ease-state-change hover:opacity-90 active:scale-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary cursor-pointer"
+            className="inline-flex items-center justify-center bg-primary text-on-primary px-3 md:px-gutter-lg py-1.5 md:py-gutter-sm rounded-full font-body text-label-sm md:text-body-sm font-semibold whitespace-nowrap shrink-0 transition-transform duration-state-change ease-state-change hover:opacity-90 active:scale-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary cursor-pointer"
           >
             <span className="md:hidden">Join</span>
             <span className="hidden md:inline">Join Community</span>
@@ -61,7 +61,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenJoinModal }) => {
             aria-expanded={mobileMenuOpen}
             aria-controls="mobile-nav-drawer"
             onClick={() => setMobileMenuOpen((prev) => !prev)}
-            className="md:hidden w-10 h-10 bg-surface-container-low border border-outline flex items-center justify-center rounded-full text-on-surface hover:border-outline-strong transition-colors cursor-pointer"
+            className="md:hidden w-9 h-9 bg-surface-container-low border border-outline flex items-center justify-center rounded-full text-on-surface hover:border-outline-strong transition-colors cursor-pointer"
           >
             {mobileMenuOpen ? <X className="w-4 h-4" /> : <Menu className="w-4 h-4" />}
           </button>

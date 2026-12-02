@@ -18,7 +18,7 @@ export const EventsSection: React.FC = () => {
   return (
     <section
       id="sessions"
-      className="relative overflow-hidden py-gutter-xl md:py-28 px-gutter-md md:px-gutter-xl"
+      className="relative overflow-hidden min-h-[calc(100svh-14rem)] md:min-h-[calc(100svh-17rem)] flex flex-col justify-center scroll-mt-14 md:scroll-mt-16 py-12 md:py-16 px-gutter-md md:px-gutter-xl"
     >
       {/* Corner Charm Cluster (Bottom-Left sitting right above snow border) */}
       <div

@@ -158,10 +158,18 @@ export const CharmTile: React.FC<CharmTileProps> = ({
 
 interface PixelGridBlockProps {
   size?: number;
+  className?: string;
 }
 
-export const PixelGridBlock: React.FC<PixelGridBlockProps> = ({ size = 70 }) => (
-  <svg width={size} height={size} viewBox="0 0 25 25" fill="none" aria-hidden="true">
+export const PixelGridBlock: React.FC<PixelGridBlockProps> = ({ size = 70, className }) => (
+  <svg
+    width={className ? undefined : size}
+    height={className ? undefined : size}
+    className={className}
+    viewBox="0 0 25 25"
+    fill="none"
+    aria-hidden="true"
+  >
     {/* Row 0 */}
     <rect x="0" y="0" width="5" height="5" fill="#8B2500" />
     <rect x="5" y="0" width="5" height="5" fill="#6BE04A" />

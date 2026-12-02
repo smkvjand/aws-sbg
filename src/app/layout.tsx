@@ -144,9 +144,9 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`scroll-smooth ${mulish.variable} ${instrumentSans.variable} ${splineSansMono.variable}`}
+      className={`scroll-smooth overflow-x-clip ${mulish.variable} ${instrumentSans.variable} ${splineSansMono.variable}`}
     >
-      <body className="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary overflow-x-hidden">
+      <body className="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary overflow-x-clip">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredDataGraph) }}

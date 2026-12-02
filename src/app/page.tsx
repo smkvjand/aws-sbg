@@ -17,7 +17,7 @@ export default function HomePage() {
     <>
       <FallingCharmsLayer />
 
-      <div className="relative z-10 min-h-screen flex flex-col">
+      <div className="relative z-10 min-h-svh flex flex-col overflow-x-clip">
         <Navbar onOpenJoinModal={() => setActiveModal({ type: 'join' })} />
 
         <main className="flex-1">
